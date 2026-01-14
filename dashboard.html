@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>关键卤代物质排放数据平台 · Dashboard</title>
+  <link rel="stylesheet" href="assets/style.css"/>
+  <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body data-page="dashboard">
+<div class="container">
+  <div class="nav">
+    <div class="brand">
+      <div class="logo">🧪</div>
+      <div>
+        <div class="title">关键卤代物质排放数据平台</div>
+        <div class="subtitle">Years: 1980–2025 · Unit: Gg/yr</div>
+      </div>
+    </div>
+    <div class="tabs">
+      <a class="tab" data-page="home" href="index.html">首页</a>
+      <a class="tab" data-page="dashboard" href="dashboard.html">Dashboard</a>
+      <a class="tab" data-page="explorer" href="explorer.html">Explorer</a>
+      <a class="tab" data-page="register" href="register.html">Register</a>
+      <a class="tab" data-page="about" href="about.html">About</a>
+    </div>
+    <div class="badge" id="badge">Records: —</div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>筛选</h2>
+      <label>气体（gas）</label><select id="gas"></select>
+      <label>区域（region）</label><select id="region"></select>
+      <label>模式（mode）</label>
+      <select id="mode">
+        <option value="single">单一研究（可显示不确定性带）</option>
+        <option value="compare">多研究对比（同一 gas+region）</option>
+      </select>
+
+      <div id="studyBlock">
+        <label>研究/文献（study）</label><select id="study"></select>
+        <label>不确定性带（lower–upper）</label>
+        <select id="band">
+          <option value="on">显示</option>
+          <option value="off">隐藏</option>
+        </select>
+      </div>
+
+      <div class="row" style="margin-top:10px;">
+        <button id="exportFilteredJson">导出当前筛选 JSON</button>
+        <button id="exportFilteredCsv">导出当前筛选 CSV</button>
+      </div>
+
+      <div class="row" style="margin-top:10px;">
+        <button id="exportAllJson">导出全部 JSON</button>
+        <button id="exportAllCsv">导出全部 CSV</button>
+      </div>
+
+      
+    </div>
+
+    <div class="card">
+      <h2>趋势图（Trend）</h2>
+      <div class="small" id="sub">—</div>
+      <div id="trend" class="plot"></div>
+
+      <div style="height:8px"></div>
+
+      <h2>区域快照（Regional snapshot）</h2>
+      <div class="small" id="sub2">—</div>
+      <div id="bars" class="plot smallplot"></div>
+    </div>
+  </div>
+
+  <div class="footer">Generated 2026-01-09 08:16:23 · Data embedded in assets/data.js · 1980–2025 · Gg/yr</div>
+</div>
+</body></html>

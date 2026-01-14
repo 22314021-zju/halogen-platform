@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>关键卤代物质排放数据平台 · 首页</title>
+  <link rel="stylesheet" href="assets/style.css"/>
+  <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body data-page="home">
+<div class="container">
+  <div class="nav">
+    <div class="brand">
+      <div class="logo">🧪</div>
+      <div>
+        <div class="title">关键卤代物质排放数据平台</div>
+        <div class="subtitle">Years: 1980–2025 · Unit: Gg/yr</div>
+      </div>
+    </div>
+    <div class="tabs">
+      <a class="tab" data-page="home" href="index.html">首页</a>
+      <a class="tab" data-page="dashboard" href="dashboard.html">Dashboard</a>
+      <a class="tab" data-page="explorer" href="explorer.html">Explorer</a>
+      <a class="tab" data-page="register" href="register.html">Register</a>
+      <a class="tab" data-page="about" href="about.html">About</a>
+    </div>
+    <div class="badge" id="badge">Records: —</div>
+  </div>
+
+  
+  <div class="grid one">
+  <div class="hero">
+    <h1>关键卤代物质排放数据平台</h1>
+    <p class="lede">
+      本平台汇集并展示 ODS（如 CFCs/HCFCs）、HFCs、PFCs 与 SF₆ 等关键卤代/含氟气体的排放数据，
+      以统一字段结构呈现不同来源（清单/报告/文献/反演）的时间序列与区域差异，支持交互可视化与导出，
+      便于学术交流与结果复用。
+    </p>
+
+    <div class="pills">
+      <span class="pill">ODS · HFCs · PFCs · SF₆</span>
+      <span class="pill">1980–2025</span>
+      <span class="pill">Gg/yr</span>
+      <span class="pill">Interactive charts</span>
+    </div>
+
+    <div class="heroActions">
+      <a href="dashboard.html">进入 Dashboard</a>
+      <a class="secondary" href="explorer.html">数据 Explorer</a>
+      <a class="secondary" href="about.html">平台说明</a>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:14px;">
+    <h2>平台能力</h2>
+    <div class="featureGrid">
+      <div class="feature">
+        <div class="h">多来源对比</div>
+        <div class="d">同一气体与区域下对比不同来源的排放估计，快速识别一致性与差异。</div>
+      </div>
+      <div class="feature">
+        <div class="h">交互可视化</div>
+        <div class="d">趋势图与区域快照支持缩放、悬停读数、图例开关与导出图片。</div>
+      </div>
+      <div class="feature">
+        <div class="h">标准化导出</div>
+        <div class="d">按筛选条件导出 CSV/JSON，便于论文作图与统计分析。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="split">
+    <div class="card">
+      <h2>背景简介</h2>
+      <p>
+        ODS（臭氧消耗物质）包括部分氯氟烃（CFCs）与含氢氯氟烃（HCFCs），历史上广泛用于制冷、发泡等应用。
+        HFCs 在部分场景中作为替代物使用，但许多 HFC 具有较强温室效应；PFCs 与 SF₆ 常见于半导体、电力与冶金等行业，
+        且大气寿命较长。
+      </p>
+      <p>
+        不同数据来源在 system boundary、部门划分与统计方法上可能存在差异。本平台以统一字段结构呈现结果，便于浏览、对比与复用。
+      </p>
+    </div>
+
+    <div class="list">
+      <h2>展示口径</h2>
+      <div class="item"><div class="k">年份范围</div><div class="v">1980–2025</div></div>
+      <div class="item"><div class="k">单位</div><div class="v">Gg/yr</div></div>
+      <div class="item"><div class="k">字段</div><div class="v">gas · region · study · year · value · lower/upper</div></div>
+      <div class="item"><div class="k">study 规整</div><div class="v">已去除类似 [MMY]/[DQN] 后缀</div></div>
+    </div>
+  </div>
+</div>
+
+
+  <div class="footer">Generated 2026-01-09 08:16:23 · Data embedded in assets/data.js · 1980–2025 · Gg/yr</div>
+</div>
+</body></html>

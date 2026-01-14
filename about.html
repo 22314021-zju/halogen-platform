@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>关键卤代物质排放数据平台 · About</title>
+  <link rel="stylesheet" href="assets/style.css"/>
+  <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body data-page="about">
+<div class="container">
+  <div class="nav">
+    <div class="brand">
+      <div class="logo">🧪</div>
+      <div>
+        <div class="title">关键卤代物质排放数据平台</div>
+        <div class="subtitle">Years: 1980–2025 · Unit: Gg/yr</div>
+      </div>
+    </div>
+    <div class="tabs">
+      <a class="tab" data-page="home" href="index.html">首页</a>
+      <a class="tab" data-page="dashboard" href="dashboard.html">Dashboard</a>
+      <a class="tab" data-page="explorer" href="explorer.html">Explorer</a>
+      <a class="tab" data-page="register" href="register.html">Register</a>
+      <a class="tab" data-page="about" href="about.html">About</a>
+    </div>
+    <div class="badge" id="badge">Records: —</div>
+  </div>
+
+  <div class="grid one">
+  <div class="card">
+    <h2>About</h2>
+    <p>本平台用于整理与展示关键卤代/含氟气体排放数据（ODS、HFCs、PFCs、SF₆ 等），支持筛选、可视化与导出，便于学术交流与结果复用。</p>
+
+    <h2 style="margin-top:16px;">数据字段</h2>
+    <div class="small">
+      <ul>
+        <li><b>gas</b>：物质名称（如 CFC-11、HCFC-22、HFC-134a、C2F6、SF6 等）</li>
+        <li><b>region</b>：区域（国家/省/区域等）</li>
+        <li><b>study</b>：来源标识（文献/清单/报告/反演等）</li>
+        <li><b>year</b>：年份（1980–2025）</li>
+        <li><b>value</b>：排放值（Gg/yr）</li>
+        <li><b>lower/upper</b>：不确定性区间（可选）</li>
+      </ul>
+    </div>
+
+    <h2 style="margin-top:16px;">说明</h2>
+    <div class="small">
+      <ul>
+        <li>不同来源的 system boundary、部门划分、时空分辨率与统计方法可能不同，直接对比时应结合来源说明。</li>
+        <li><b>study</b> 字段已规整：去除类似 <code>[MMY]</code>、<code>[DQN]</code> 的后缀标签，仅保留可读来源名称。</li>
+        <li>如需引用，请在 study 对应的原始文献/报告/数据产品中核对引用信息与版本号。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+  <div class="footer">Generated 2026-01-09 08:16:23 · Data embedded in assets/data.js · 1980–2025 · Gg/yr</div>
+</div>
+</body></html>
